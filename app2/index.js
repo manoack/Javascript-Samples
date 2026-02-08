@@ -2,7 +2,7 @@ const http = require('http');
 
 const port = process.env.PORT ? Number(process.env.PORT) : 3001;
 const targetHost = process.env.TARGET_HOST || 'localhost';
-const targetPort = process.env.TARGET_PORT ? Number(process.env.TARGET_PORT) : 3000;
+const targetPort = process.env.TARGET_PORT ? Number(process.env.TARGET_PORT) : 3002;
 
 const server = http.createServer((req, res) => {
   const now = new Date().toISOString();
